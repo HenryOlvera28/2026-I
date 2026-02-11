@@ -1,0 +1,130 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Maria Vega",
+            "email": "maria.vega@test.com",
+            "password": "pass123",
+            "avatar_url": ""
+        },
+        {
+            "id": 2,
+            "name": "Bruno Paredes",
+            "email": "bruno.paredes@test.com",
+            "password": "pass123",
+            "avatar_url": ""
+        },
+        {
+            "id": 3,
+            "name": "Camila Ríos",
+            "email": "camila.rios@test.com",
+            "password": "pass123",
+            "avatar_url": ""
+        },
+        {
+            "id": 4,
+            "name": "Diego Molina",
+            "email": "diego.molina@test.com",
+            "password": "pass123",
+            "avatar_url": ""
+        }
+    ],
+    "movies": [
+        {
+            "id": 1,
+            "name": "Midnight Reels",
+            "description": "A late-night cinema worker discovers a hidden reel that changes the memories of everyone who watches it.",
+            "release_date": "2025-11-15T00:00:00Z",
+            "genre_tag": "thriller",
+            "cover_url": "https://picsum.photos/seed/midnight-reels/400/600"
+        },
+        {
+            "id": 2,
+            "name": "Neon Shore",
+            "description": "A small coastal town lights up every night with a mysterious neon tide, pulling strangers into strange alliances.",
+            "release_date": "2024-08-02T00:00:00Z",
+            "genre_tag": "mystery",
+            "cover_url": "https://picsum.photos/seed/neon-shore/400/600"
+        },
+        {
+            "id": 3,
+            "name": "Clockwork Carnival",
+            "description": "A traveling carnival powered by mechanical wonders arrives once a decade, collecting secrets as the price of entry.",
+            "release_date": "2026-01-20T00:00:00Z",
+            "genre_tag": "fantasy",
+            "cover_url": "https://picsum.photos/seed/clockwork-carnival/400/600"
+        },
+        {
+            "id": 4,
+            "name": "Paper Satellites",
+            "description": "Two friends launch handmade satellites with handwritten messages, accidentally starting a worldwide scavenger hunt.",
+            "release_date": "2023-04-10T00:00:00Z",
+            "genre_tag": "drama",
+            "cover_url": "https://picsum.photos/seed/paper-satellites/400/600"
+        },
+        {
+            "id": 5,
+            "name": "The Last Popcorn",
+            "description": "A comedy about a bankrupt movie theater that survives by hosting absurd themed screenings and chaotic fan clubs.",
+            "release_date": "2022-09-30T00:00:00Z",
+            "genre_tag": "comedy",
+            "cover_url": "https://picsum.photos/seed/the-last-popcorn/400/600"
+        },
+        {
+            "id": 6,
+            "name": "Solar Avenue",
+            "description": "In a city powered by sunlight, a blackout reveals who has been stealing nights from the calendar.",
+            "release_date": "2025-03-05T00:00:00Z",
+            "genre_tag": "sci-fi",
+            "cover_url": "https://picsum.photos/seed/solar-avenue/400/600"
+        },
+        {
+            "id": 7,
+            "name": "Harbor of Echoes",
+            "description": "A sound engineer records voices at an old harbor and realizes the waves replay conversations from the future.",
+            "release_date": "2024-12-12T00:00:00Z",
+            "genre_tag": "suspense",
+            "cover_url": "https://picsum.photos/seed/harbor-of-echoes/400/600"
+        },
+        {
+            "id": 8,
+            "name": "Velvet Protocol",
+            "description": "A heist crew must follow an elegant set of rules to steal a painting, but the rules are the real trap.",
+            "release_date": "2025-07-18T00:00:00Z",
+            "genre_tag": "action",
+            "cover_url": "https://picsum.photos/seed/velvet-protocol/400/600"
+        },
+        {
+            "id": 9,
+            "name": "A Minor Miracle",
+            "description": "A heartfelt story of a teacher whose students discover that small acts can reshape an entire neighborhood.",
+            "release_date": "2021-06-01T00:00:00Z",
+            "genre_tag": "family",
+            "cover_url": "https://picsum.photos/seed/a-minor-miracle/400/600"
+        },
+        {
+            "id": 10,
+            "name": "Static Garden",
+            "description": "A botanist grows plants that react to radio frequencies, decoding a message that shouldn’t exist.",
+            "release_date": "2026-02-01T00:00:00Z",
+            "genre_tag": "sci-fi",
+            "cover_url": "https://picsum.photos/seed/static-garden/400/600"
+        },
+        {
+            "id": 11,
+            "name": "Café After Credits",
+            "description": "Every night after the last movie, strangers meet at the same café and retell the film as if they lived it.",
+            "release_date": "2023-11-23T00:00:00Z",
+            "genre_tag": "romance",
+            "cover_url": "https://picsum.photos/seed/cafe-after-credits/400/600"
+        },
+        {
+            "id": 12,
+            "name": "Zero Day Matinee",
+            "description": "A documentary-style mystery about a matinee screening that everyone remembers, except it never happened.",
+            "release_date": "2024-02-14T00:00:00Z",
+            "genre_tag": "documentary",
+            "cover_url": "https://picsum.photos/seed/zero-day-matinee/400/600"
+        }
+    ]
+}
